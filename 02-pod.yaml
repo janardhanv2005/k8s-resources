@@ -1,0 +1,10 @@
+apiVersion: v1
+Kind: Pod
+metadata:
+  name: frontend
+  labels:
+    environment: development
+spec:
+  container:
+  - image: nginx
+    name: frontend 
