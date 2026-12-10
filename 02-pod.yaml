@@ -8,3 +8,5 @@ spec:
   containers:
   - image: nginx
     name: frontend 
+    ports:
+      containerPort: 80
