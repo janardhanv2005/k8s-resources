@@ -6,7 +6,7 @@ metadata:
     environment: development
 spec:
   containers:
-  - image: nginx
+  - image: nginx:1.26
     name: frontend 
     ports:
     - containerPort: 80

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: frontend
+  labels:
+    environment: development
+spec:
+  containers:
+  - image: nginx:1.26
+    name: frontend 
+    ports:
+    - containerPort: 80
+  - image: almalinux:9
+    name: almalinux
+    command: ["sleep", "2000"] 
