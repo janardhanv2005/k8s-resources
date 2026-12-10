@@ -5,6 +5,6 @@ metadata:
   labels:
     environment: development
 spec:
-  container:
+  containers:
   - image: nginx
     name: frontend 
