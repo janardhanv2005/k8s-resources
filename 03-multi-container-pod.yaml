@@ -1,13 +1,13 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: frontend
+  name: multi-cont
   labels:
     environment: development
 spec:
   containers:
   - image: nginx:1.26
-    name: frontend 
+    name: nginx 
     ports:
     - containerPort: 80
   - image: almalinux:9
