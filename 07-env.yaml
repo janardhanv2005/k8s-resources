@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: env-demo
+  namespace: roboshop
+  labels:
+    environment: development
+spec:
+  containers:
+  - image: nginx:1.26
+    name: nginx 
+    ports:
+    - containerPort: 80
+    env:
+    - name: cource
+      value: kubernetes
+    - name: trainer
+      value: janardhan
+    - name: duration
+      value: 15hrs
