@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: nginx
+  name: env-demo
   labels:
     environment: development
 spec:
@@ -10,3 +10,6 @@ spec:
     name: nginx 
     ports:
     - containerPort: 80
+    envFrom:
+    - configMapRef:
+        name: cource-info
