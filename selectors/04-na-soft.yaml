@@ -14,14 +14,14 @@ spec:
             values:
               - us-east-1d
               - us-east-1c
-      # requiredDuringSchedulingIgnoredDuringExecution:
-      #   nodeSelectorTerms:
-      #   - matchExpressions:
-      #     - key: topology.kubernetes.io/zone
-      #       operator: In
-      #       values:
-      #       - us-east-1b
-      #       - us-east-1c
+      requiredDuringSchedulingIgnoredDuringExecution:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: topology.kubernetes.io/zone
+            operator: In
+            values:
+            - us-east-1d
+            - us-east-1c
   containers:
   - image: nginx:1.26
     name: nginx
