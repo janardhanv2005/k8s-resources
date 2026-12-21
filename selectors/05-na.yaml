@@ -13,13 +13,17 @@ spec:
             operator: In
             values:
               - roboshop
+          - key: topology.kubernetes.io
+            operator: In
+            values:
+            - us-east-1b
       - weight: 10
         preference:
           matchExpressions:
           - key: project
             operator: In
             values:
-              - roboshop
+              - amazon
           - key: gpu
             operator: In 
             values:
