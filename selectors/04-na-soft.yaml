@@ -9,11 +9,11 @@ spec:
       - weight: 1
         preference:
           matchExpressions:
-          - key: another-node-label-key
+          - key: project
             operator: In
             values:
-              - us-east-1d
-              - us-east-1c
+              - roboshop
+              - flipkart
       requiredDuringSchedulingIgnoredDuringExecution:
         nodeSelectorTerms:
         - matchExpressions:
